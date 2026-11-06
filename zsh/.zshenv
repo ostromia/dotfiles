@@ -22,3 +22,6 @@ export CLAUDE_CONFIG_DIR="$HOME/.config/claude"
 
 SHELL_SESSIONS_DISABLE=1
 
+export GOPATH="${XDG_DATA_HOME:-$HOME/.local/share}/go"
+export PATH="$GOPATH/bin:$PATH"
+
