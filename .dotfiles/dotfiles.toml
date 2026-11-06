@@ -90,5 +90,6 @@ include = ["keymap.json", "settings.json"]
 
 [zsh]
 source = "~/GitHub/dotfiles/zsh/"
-target.macos = "~"
+target.macos = "~/.config/zsh/"
 include = [".hushlogin", ".zprofile", ".zshenv", ".zshrc"]
+
