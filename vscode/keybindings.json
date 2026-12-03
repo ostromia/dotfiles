@@ -4,6 +4,7 @@
 	{ "key": "cmd+w", "command": "workbench.action.closeActiveEditor" },
 	{ "key": "cmd+l", "command": "workbench.action.nextEditor" },
 	{ "key": "cmd+h", "command": "workbench.action.previousEditor" },
+	{ "key": "cmd+shift+c", "command": "copyFilePath" },
 
 	// terminal
 	{ "key": "cmd+r", "command": "workbench.action.togglePanel" },
